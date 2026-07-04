@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Form</title>
+</head>
+<body>
+    <h1>Student Form</h1>
+    <form action="" autocomplete="off" method="post">
+
+        <fieldset>
+        <legend>Student Form </legend>
+
+        <label for="SName">Student Name</label>
+        <input type="text" placeholder="Enter your Name" id="SName" name="SName">
+        <br><br>
+
+        <label for="SNo">Phone Number</label>
+        <input type="tel" placeholder="Enter your Number" id="SNo" name="SNo" maxlength="10" minlength="10">
+        <br><br>
+
+        <label for="SPassword">Password</label>
+        <input type="password" placeholder="Enter Password" id="SPassword" name="SPassword" minlength="5">
+        <br><br>
+
+        <label for="SAge">Age</label>
+        <input type="number" placeholder="Enter Your Age" id="SAge" name="SAge">
+        <br><br>
+
+        <label for="SEmail">Email</label>
+        <input type="email" placeholder="Enter Your Email" id="SEmail" name="SEmail" value="abcd@gmail.com">
+        <br><br>
+
+        <label for="">Subject</label>
+        <br><br>
+        
+        <label for="Sub1">HTML</label>
+        <input type="checkbox" name="Sub1" id="Sub1" value="HTML">
+        <label for="Sub2">CSS</label>
+        <input type="checkbox" name="Sub2" id="Sub2" value="CSS" >
+        <label for="Sub3">JAVA</label>
+        <input type="checkbox" name="Sub3" id="Sub3" value="JAVA" >
+        <br><br>
+
+        <button>submit</button>
+        <br><br>
+
+        <label for="Gender" >Select Gender</label>
+        <br><br>
+
+        <input type="radio" name="Gender">
+        <label for="">Male</label>
+        <input type="radio" name="Gender">
+        <label for="">Female</label>
+        <input type="radio" name="Gender">
+        <label for="">Other</label>
+        <br><br>
+
+        <label for="">Address</label><br><br>
+            <textarea name="StudAddres" id="StudAddress" placeholder="Enter Your Address" rows="15" cols="60"></textarea>
+            <br><br>
+
+        <label for="">Select any One Course</label>
+        <br><br>
+
+        <select name="Course" id="">
+            <option value="Select Course">Select Course</option>
+            <option value="Java">Java</option>
+            <option value="HTML">HTML</option>
+            <option value="CSS">CSS</option>
+        </select>
+        <br><br>
+
+        <label for="">Enter your DOB</label>
+        <input type="date" name="" id="">
+        <br><br>
+        
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+        <button disabled="disabled">Disable</button>
+
+
+
+         </fieldset>
+
+    </form>
+</body>
+</html>
+
+<!-- 
+TEXTAREA-multiline data
+ROWS,COLS important
+INPUT   -Singleline data
+            get method            post method
+            data will be visible  in url  not visible in url
+            data not secure       secure
+            less amt od data      more amt of data
+            
+-->
